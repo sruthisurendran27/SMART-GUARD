@@ -38,3 +38,6 @@ Working Prototype – TRL 3
 **Project Name:** SmartGuard  
 **Domain:** IoT and Water Quality Monitoring
 
+## 📊 System Block Diagram
+
+![SmartGuard Block Diagram](Block%20diagram.jpeg)
